@@ -1,3 +1,5 @@
+2026/12/11 The recording continues for a minute after the room disappears.
+
 2026/12/10 I asked my browser to focus. It opened another tab.
 
 2026/12/09 The sandwich applied for a job. It had excellent references on both sides.
