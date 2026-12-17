@@ -1,3 +1,5 @@
+2026/12/17 I asked a librarian for books on paranoia. She whispered, they're right behind you.
+
 2026/12/16 The footprints stop at the mirror.
 
 2026/12/15 The origami club folded before its first meeting.
