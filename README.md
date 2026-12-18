@@ -1,3 +1,5 @@
+2026/12/18 My electric bill arrived. Apparently I'm funding a small sun.
+
 2026/12/17 I asked a librarian for books on paranoia. She whispered, they're right behind you.
 
 2026/12/16 The footprints stop at the mirror.
